@@ -1,0 +1,72 @@
+<Window x:Class="AutoService.LoginWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Автосервис" Height="550" Width="900"
+        WindowStartupLocation="CenterScreen"
+        WindowStyle="None" AllowsTransparency="True"
+        Background="Transparent">
+    
+    <Border Background="White" BorderBrush="#1a1a2e" BorderThickness="2">
+        <Grid>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="1.5*"/>
+                <ColumnDefinition Width="1*"/>
+            </Grid.ColumnDefinitions>
+            
+            <!-- ЛЕВАЯ ПАНЕЛЬ -->
+            <Border Grid.Column="0">
+                <Border.Background>
+                    <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                        <GradientStop Color="#1a1a2e" Offset="0"/>
+                        <GradientStop Color="#16213e" Offset="0.5"/>
+                        <GradientStop Color="#0f3460" Offset="1"/>
+                    </LinearGradientBrush>
+                </Border.Background>
+                
+                <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center" Margin="20">
+                    <TextBlock Text="🔧" FontSize="80" Foreground="#e94560" HorizontalAlignment="Center"/>
+                    <TextBlock Text="АВТОСЕРВИС" FontSize="32" FontWeight="Bold" Foreground="White" HorizontalAlignment="Center" Margin="0,20,0,0"/>
+                    <TextBlock Text="МАСТЕР" FontSize="28" Foreground="#e94560" FontWeight="Bold" HorizontalAlignment="Center"/>
+                    <TextBlock Text="Профессиональный ремонт" FontSize="13" Foreground="#aaa" HorizontalAlignment="Center" Margin="0,20,0,0"/>
+                    <TextBlock Text="автомобилей любой сложности" FontSize="13" Foreground="#aaa" HorizontalAlignment="Center"/>
+                    
+                    <Border Background="#e94560" Height="2" Width="60" Margin="0,30,0,30" HorizontalAlignment="Center"/>
+                    
+                    <StackPanel Orientation="Horizontal" Margin="0,5">
+                        <TextBlock Text="✓" Foreground="#4ecdc4" FontSize="14" Margin="0,0,8,0"/>
+                        <TextBlock Text="Бесплатная диагностика" Foreground="#ccc" FontSize="12"/>
+                    </StackPanel>
+                    <StackPanel Orientation="Horizontal" Margin="0,5">
+                        <TextBlock Text="✓" Foreground="#4ecdc4" FontSize="14" Margin="0,0,8,0"/>
+                        <TextBlock Text="Гарантия на работу" Foreground="#ccc" FontSize="12"/>
+                    </StackPanel>
+                    <StackPanel Orientation="Horizontal" Margin="0,5">
+                        <TextBlock Text="✓" Foreground="#4ecdc4" FontSize="14" Margin="0,0,8,0"/>
+                        <TextBlock Text="Оригинальные запчасти" Foreground="#ccc" FontSize="12"/>
+                    </StackPanel>
+                </StackPanel>
+            </Border>
+            
+            <!-- ПРАВАЯ ПАНЕЛЬ -->
+            <Border Grid.Column="1" Background="White">
+                <StackPanel VerticalAlignment="Center" Margin="30">
+                    <TextBlock Text="ДОБРО ПОЖАЛОВАТЬ" FontSize="22" FontWeight="Bold" Foreground="#1a1a2e" HorizontalAlignment="Center"/>
+                    <TextBlock Text="Войдите в свой аккаунт" FontSize="12" Foreground="#888" HorizontalAlignment="Center" Margin="0,5,0,30"/>
+                    
+                    <TextBlock Text="ЛОГИН" FontSize="11" FontWeight="Bold" Foreground="#1a1a2e" Margin="0,0,0,5"/>
+                    <TextBox x:Name="txtLogin" Height="42" FontSize="14" BorderBrush="#ddd" BorderThickness="1" Background="#f8f9fa"/>
+                    
+                    <TextBlock Text="ПАРОЛЬ" FontSize="11" FontWeight="Bold" Foreground="#1a1a2e" Margin="0,15,0,5"/>
+                    <PasswordBox x:Name="txtPass" Height="42" FontSize="14" BorderBrush="#ddd" BorderThickness="1" Background="#f8f9fa"/>
+                    
+                    <Button x:Name="btnLogin" Content="ВОЙТИ" Height="45" Margin="0,25,0,10" Background="#e94560" Foreground="White" FontSize="14" FontWeight="Bold" Cursor="Hand"/>
+                    <Button x:Name="btnRegister" Content="ЗАРЕГИСТРИРОВАТЬСЯ" Height="40" Margin="0,5" Background="Transparent" Foreground="#e94560" FontSize="13" FontWeight="Bold" BorderBrush="#e94560" BorderThickness="1" Cursor="Hand"/>
+                    
+                    <TextBlock Text="© 2024 Автосервис Мастер" FontSize="9" Foreground="#bbb" HorizontalAlignment="Center" Margin="0,25,0,0"/>
+                </StackPanel>
+            </Border>
+            
+            <Button x:Name="btnClose" Content="✕" Width="30" Height="30" HorizontalAlignment="Right" VerticalAlignment="Top" Margin="0,15,15,0" Background="Transparent" BorderThickness="0" FontSize="16" Foreground="#888" Cursor="Hand"/>
+        </Grid>
+    </Border>
+</Window>

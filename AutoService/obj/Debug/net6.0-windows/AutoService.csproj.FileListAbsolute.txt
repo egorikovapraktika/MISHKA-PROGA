@@ -1,0 +1,4 @@
+C:\AutoService\obj\Debug\net6.0-windows\AutoService.csproj.AssemblyReference.cache
+C:\AutoService\obj\Debug\net6.0-windows\App.baml
+C:\AutoService\obj\Debug\net6.0-windows\App.g.cs
+C:\AutoService\obj\Debug\net6.0-windows\AutoService_MarkupCompile.cache
